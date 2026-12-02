@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gwpic"
+version = "0.1.0"
+description = "Generalized-harmonic numerical relativity in a vector/tensor spherical-harmonic basis, a 2D3V EM PIC code, and their coupling: gravitational-wave to plasma-wave conversion"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Rogerio Jorge"}]
+dependencies = ["numpy>=1.23", "scipy>=1.9", "sympy>=1.11", "matplotlib>=3.6"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["gwpic"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
